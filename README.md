@@ -53,6 +53,7 @@ Open source AI coding assistants and models.
 - [CodeBERT](https://github.com/microsoft/CodeBERT) - Pre-trained model for programming languages by Microsoft Research.
 - [Ollama](https://ollama.ai) - Run open-source LLMs locally, including code-focused models like CodeLlama.
 - [LocalAI](https://localai.io) - Drop-in replacement for OpenAI API running locally with consumer-grade hardware.
+- [Bebok](https://github.com/henrykbrzoska/bebok) - Local-first AI coding agent with a headless Rust engine and Tauri desktop app, works with any LLM provider, supports MCP, sub-agent orchestration and a built-in browser for verification.
 
 ## Free Tools
 
