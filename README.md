@@ -53,6 +53,7 @@ Open source AI coding assistants and models.
 - [CodeBERT](https://github.com/microsoft/CodeBERT) - Pre-trained model for programming languages by Microsoft Research.
 - [Ollama](https://ollama.ai) - Run open-source LLMs locally, including code-focused models like CodeLlama.
 - [LocalAI](https://localai.io) - Drop-in replacement for OpenAI API running locally with consumer-grade hardware.
+- [ProPR](https://github.com/integry/propr) - Runs coding agents in parallel in separate Docker containers and Git worktrees, turning labeled GitHub issues into reviewable pull requests.
 
 ## Free Tools
 
