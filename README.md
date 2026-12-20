@@ -19,6 +19,7 @@
 AI-powered extensions and plugins for existing IDEs.
 
 - [GitHub Copilot](https://github.com/features/copilot) - AI pair programmer powered by OpenAI Codex and GPT-4, integrated directly into VS Code, JetBrains IDEs, and more.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Tabnine](https://www.tabnine.com) - AI assistant with privacy-focused approach, learns from your codebase patterns, supports all major IDEs.
 - [Amazon Q Developer](https://aws.amazon.com/q/developer/) - AWS's AI coding assistant (evolved from CodeWhisperer), free for individual use including commercial projects.
 - [Continue](https://continue.dev) - Open-source AI code assistant that you can customize and extend, works with any LLM.
